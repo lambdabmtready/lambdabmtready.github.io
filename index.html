@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Support - BMT Ready</title>
     <style>
-        /* Light Mode (Default) - Based on your provided palette */
+        /* Light Mode (Default) */
         :root {
             --page-bg: #EDEAE2;
             --page-bg-alt: #F4F2EC;
@@ -14,49 +14,49 @@
             /* Text Colors */
             --text-main: #1A1A18;
             --text-muted: #5A5A50;
-            --heading-color: #5A4A20; /* Deep gold */
+            --heading-color: #5A4A20; 
             
             /* Accents & Borders */
-            --primary-accent: #C8963E; /* Main gold */
+            --primary-accent: #C8963E; 
             --border-color: #E0DDD3;
             --border-accent: #C8C8C0;
-            --link-color: #9A5A10; /* Amber text */
+            --link-color: #9A5A10; 
             
-            /* Card Header */
-            --card-header-bg: #C8963E; /* Main gold */
-            --card-header-text: #1A1A18;
+            /* Card Header - Adjusted to be lighter */
+            --card-header-bg: #F4E0B8; /* Light gold fill */
+            --card-header-text: #3A3A30; /* Body dark */
             
             /* Email Box */
-            --email-bg: #F4EDD8; /* Pale gold bg */
-            --email-border: #D8C898; /* Gold border */
-            --email-text: #5A4A20; /* Deep gold */
+            --email-bg: #F4EDD8; 
+            --email-border: #D8C898; 
+            --email-text: #5A4A20; 
         }
 
-        /* Dark Mode - Extrapolated from your palette for a cohesive look */
+        /* Dark Mode */
         @media (prefers-color-scheme: dark) {
             :root {
-                --page-bg: #1A1A18; /* Primary black */
+                --page-bg: #1A1A18; 
                 --page-bg-alt: #242421; 
-                --card-bg: #3A3A30; /* Body dark */
+                --card-bg: #3A3A30; 
                 
                 /* Text Colors */
-                --text-main: #FDFCF8; /* Card surface */
-                --text-muted: #9A9A8A; /* Section label */
-                --heading-color: #F4E0B8; /* Light gold fill */
+                --text-main: #FDFCF8; 
+                --text-muted: #9A9A8A; 
+                --heading-color: #F4E0B8; 
                 
                 /* Accents & Borders */
                 --primary-accent: #C8963E; 
-                --border-color: #5A5A50; /* Muted gray */
+                --border-color: #5A5A50; 
                 --border-accent: #8A7A70;
-                --link-color: #F4E0B8; /* Light gold fill */
+                --link-color: #F4E0B8; 
                 
-                /* Card Header */
-                --card-header-bg: #5A4A20; /* Deep gold */
-                --card-header-text: #FDFCF8;
+                /* Card Header - Adjusted to be less dark/harsh */
+                --card-header-bg: #9A8A50; /* Dark gold text */
+                --card-header-text: #1A1A18; /* Primary black */
                 
                 /* Email Box */
                 --email-bg: #2A2A22; 
-                --email-border: #9A8A50; /* Dark gold text used as border */
+                --email-border: #9A8A50; 
                 --email-text: #F4E0B8;
             }
         }
@@ -116,6 +116,7 @@
             align-items: center;
             gap: 10px;
             border-bottom: 1px solid var(--border-color);
+            transition: background-color 0.3s ease, color 0.3s ease;
         }
 
         .card-content {
